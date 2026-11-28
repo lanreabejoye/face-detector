@@ -23,8 +23,8 @@ A lightweight Python application that uses OpenCV and a pre-trained Haar Cascade
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
-   cd your-repo-name
+   git clone https://github.com/lanreabejoye/face-detector.git
+   cd face-detector
    ```
 
 2. **Create and activate a virtual environment (optional but recommended):**
